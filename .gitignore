@@ -3,6 +3,5 @@ __pycache__/
 build/
 install/
 log/
-.colconignore
-pure_pursuit/
+.colconignore:
 LVimKeymaps/
